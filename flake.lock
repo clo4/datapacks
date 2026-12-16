@@ -21,11 +21,11 @@
     "mcmeta-summary": {
       "flake": false,
       "locked": {
-        "lastModified": 1797257399,
-        "narHash": "sha256-N5XoSj3toobz9lB7ab4dFDp2pkzDhxu8i56huEjMx+w=",
+        "lastModified": 1797344242,
+        "narHash": "sha256-dfwBvgXKbjm++q/FxYYTV/pI5WEmb8/sLL3TUKWf8bA=",
         "owner": "misode",
         "repo": "mcmeta",
-        "rev": "82dcb4863c02f8fd312583b37a518aad8f1de387",
+        "rev": "efaa052dbc1b939748883f90db5dacae507f2530",
         "type": "github"
       },
       "original": {
